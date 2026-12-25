@@ -13,7 +13,7 @@ Artinya:
 
 | Fitur | Di Pad Mini |
 |---|---|
-| **Resolusi render** | Fitur utama. Default 75% (1004×600), sekitar 44% lebih sedikit piksel untuk GPU |
+| **Resolusi render** | Fitur utama. Default 75% (1006×600), sekitar 44% lebih sedikit piksel untuk GPU |
 | Bersihkan RAM | Berguna, RAM hanya 3-6 GB |
 | Matikan penghemat baterai, Jangan Ganggu | Berfungsi |
 | Kunci refresh rate | Tidak berpengaruh, panel hanya 60 Hz |

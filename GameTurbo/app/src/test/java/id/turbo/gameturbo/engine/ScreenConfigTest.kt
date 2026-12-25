@@ -12,7 +12,7 @@ class ScreenConfigTest {
         assertNull(c.sizeOverride)
         assertNull(c.densityOverride)
         assertEquals(ScaledScreen(680, 1140, 181), c.scaled(85))
-        assertEquals(ScaledScreen(600, 1004, 160), c.scaled(75))
+        assertEquals(ScaledScreen(600, 1006, 160), c.scaled(75))
         assertEquals(ScaledScreen(480, 804, 128), c.scaled(60))
     }
 
