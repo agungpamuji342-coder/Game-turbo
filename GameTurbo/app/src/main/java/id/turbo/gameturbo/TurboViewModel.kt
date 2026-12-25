@@ -145,7 +145,7 @@ class TurboViewModel(app: Application) : AndroidViewModel(app) {
             log(LogLine(LogStatus.INFO, "⚡ Turbo untuk ${s.labelOf(pkg)}"))
             try {
                 if (ShizukuShell.hasPermission()) {
-                    engine.apply(pkg, s.options, s.maxRefreshRate, this::log)
+                    engine.apply(pkg, s.options, s.maxRefreshRate, this@TurboViewModel::log)
                 } else {
                     basicBoost(pkg, s)
                 }
@@ -173,7 +173,7 @@ class TurboViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             log(LogLine(LogStatus.INFO, "Memulihkan pengaturan HP…"))
             try {
-                if (engine.restore(this::log)) {
+                if (engine.restore(this@TurboViewModel::log)) {
                     log(LogLine(LogStatus.OK, "Selesai, pengaturan kembali normal"))
                 } else {
                     log(LogLine(LogStatus.FAIL, "Sebagian pengaturan belum pulih, tekan PULIHKAN lagi"))
